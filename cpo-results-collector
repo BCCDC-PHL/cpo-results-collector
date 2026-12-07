@@ -696,6 +696,7 @@ def main(args):
 
     gridion_run_id_regex = r'^[0-9]{8}_[0-9]{4}_X[0-9]_[A-Z0-9]{8}_[a-z0-9]{8}$'
     promethion_run_id_regex = r'^[0-9]{8}_[0-9]{4}_P2S_[0-9]{5}-[0-9]_[A-Z0-9]{8}_[a-z0-9]{8}$'
+    i100_run_id_regex = r'^[0-9]{8}_SH[0-9]{5}_[0-9]+_[A-Z0-9]{10}-[A-Z0-9]{3}$'
 
     sequencing_run_id = os.path.basename(args.analysis_dir.rstrip('/'))
 
