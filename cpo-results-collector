@@ -701,7 +701,7 @@ def main(args):
     sequencing_run_id = os.path.basename(args.analysis_dir.rstrip('/'))
 
     instrument_type = None
-    if re.match(miseq_run_id_regex, sequencing_run_id) or re.match(nextseq_run_id_regex, sequencing_run_id):
+    if re.match(miseq_run_id_regex, sequencing_run_id) or re.match(nextseq_run_id_regex, sequencing_run_id) or re.match(i100_run_id_regex, sequencing_run_id):
         instrument_type = 'illumina'
     elif re.match(gridion_run_id_regex, sequencing_run_id) or re.match(promethion_run_id_regex, sequencing_run_id):
         instrument_type = 'nanopore'
